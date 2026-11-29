@@ -19,6 +19,7 @@ assets/map.js           zoom og træk på inline SVG-kort
 assets/forecast.js      vejr og bølger fra Open-Meteo, hentes hver gang siden åbnes
 assets/rutekort.js      rigtigt kort (Leaflet + OpenStreetMap) med ruten og et ark der glider op ved tryk
 trips/ÅÅÅÅ-MM-sted.html én fil pr. tur
+noter/                  rapporter og research i Markdown, aldrig på Skrivebordet
 .nojekyll               så GitHub Pages ikke kører Jekyll
 ```
 
