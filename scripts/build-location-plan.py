@@ -45,6 +45,8 @@ activities = {
     "s27": ("surf", 120), "s28": ("hike", 150), "s29": ("swim", 90),
     "s30": ("hike", 45), "s31": ("vista", 45), "s32": ("hike", 240),
     "s33": ("beach", 90), "s39": ("city", 45),
+    "wlg-mtvic": ("vista", 30), "wlg-beehive": ("city", 30), "wlg-cablecar": ("vista", 60),
+    "wlg-quiz": ("drink", 120), "wellington-parking": ("drive", 0), "waiinu-surf": ("surf", 90),
 }
 spots = {}
 for spot in data["spots"]:

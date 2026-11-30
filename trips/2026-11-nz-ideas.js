@@ -1782,43 +1782,7 @@ window.tripIdeas = [
   "checked": "fre 20 nov og efterprøvet lør 21 nov",
   "conf": "high"
  },
- {
-  "id": "cable-car",
-  "name": "Kabelbane og planetarium, Wellington",
-  "maker": "Wellington Cable Car og Experience Wellington · Wellington Cable Car og Space Place",
-  "area": "Wellington",
-  "ll": [
-   -41.28426,
-   174.7748
-  ],
-  "cat": "gondola",
-  "dates": [
-   "2026-12-01"
-  ],
-  "when": "tir 1 dec om eftermiddagen efter I har parkeret ved Wilson Parking. Banen kører kl. 7.30 til 20.00. Space Place åbner først kl. 17.00",
-  "price": 29,
-  "priceText": "$29 samlet: Cable Car retur $13 og Space Place $16.",
-  "priceSource": "operator",
-  "duration": "ca. 1½ til 2 timer",
-  "open": "Cable Car tirsdag kl. 7.30 til 20.00 hvert 10. minut. Space Place tirsdag kl. 17.00 til 22.30 i perioden 13 okt til 13 dec.",
-  "booking": "Start ved Cable Car Lane, 280 Lambton Quay. Køb to billetter. Vælg et tidligt planetarieshow og kom ned med banen før kl. 20.00.",
-  "weather": "Planetariet fungerer i regn. Kikkertkig kræver klar himmel.",
-  "sum": "Tag den røde kabelbane op over byen og se sydhimlen i planetariet. En billig aftenaktivitet med udsigt og kort gang mellem banen og observatoriet.",
-  "note": "Returprisen kræver nedtur før banens lukning kl. 20.00. Planetariets præcise show og pladser 1 dec er ikke verificeret. Space Place ligger på 40 Salamanca Road. Kun selve banens pris på $13 er efterprøvet. Den samlede pris med Space Place er ikke bekræftet.",
-  "links": [
-   [
-    "Udbyder",
-    "https://www.wellingtoncablecar.co.nz/timetable-fares"
-   ],
-   [
-    "Book",
-    "https://www.museumswellington.org.nz/space-place/"
-   ]
-  ],
-  "phone": "+64 4 910 3140",
-  "checked": "fre 20 nov",
-  "conf": "medium"
- },
+
  {
   "id": "somes-island",
   "name": "Sejltur til Somes Island",
@@ -1857,139 +1821,10 @@ window.tripIdeas = [
   "checked": "fre 20 nov",
   "conf": "high"
  },
- {
-  "id": "garage-project-leeds",
-  "name": "Garage Project i Hannahs Laneway",
-  "maker": "Garage Project Leeds St",
-  "area": "Wellington, Hannahs Laneway",
-  "ll": [
-   -41.29304,
-   174.77673
-  ],
-  "cat": "brewery_winery",
-  "dates": [
-   "2026-12-01"
-  ],
-  "when": "tir 1 dec fra kl. 14.00 til 22.00",
-  "price": null,
-  "priceText": "Gratis at gå ind. Priser på øl står ikke på siden",
-  "priceSource": "unknown",
-  "duration": "ca. 1 til 2 timer",
-  "open": "Leeds St tir kl. 14.00 til 22.00. Taproom på 91 Aro St tir kl. 15.00 til 21.00",
-  "booking": "Ingen booking nødvendig for to",
-  "weather": "Indendørs med terrasse",
-  "sum": "Wellingtons mest skøre bryggeri med 32 haner, fx syltede agurk-øl, i den lille gade Hannahs Laneway. Wellington Chocolate Factory ligger lige om hjørnet.",
-  "note": "Bryggeriets rundvisning i Wild Workshop er kun lørdage, så den kan I ikke nå. Gå-afstand fra Cuba Street og Courtenay Place.",
-  "links": [
-   [
-    "Udbyder",
-    "https://garageproject.co.nz/locations/leeds-street"
-   ]
-  ],
-  "phone": "+64 4 389 8693",
-  "checked": "fre 20 nov og efterprøvet lør 21 nov",
-  "conf": "high"
- },
- {
-  "id": "wcf",
-  "name": "Lav din egen chokolade i Wellington",
-  "maker": "Wellington Chocolate Factory · Original Chocolatier Experience",
-  "area": "Wellington, Eva Street",
-  "ll": [
-   -41.29259,
-   174.77721
-  ],
-  "cat": "food_drink",
-  "dates": [
-   "2026-12-01"
-  ],
-  "when": "tir 1 dec om eftermiddagen, hvis der er et hold",
-  "price": 65,
-  "priceText": "$65 pr. person: tre chokoladebarer I selv laver, smagsprøver, varm kakao og 20 % rabat i butikken",
-  "priceSource": "operator",
-  "duration": "ca. 1½ time",
-  "open": "Fabrik og café åben 7 dage kl. 10.00 til 16.00. Hvilke dage og tider holdene kører, kunne ikke læses fre 20 nov Ikke bekræftet for datoen.",
-  "booking": "Book på nettet. Tjek først om der er et hold tir 1 dec",
-  "weather": "Indendørs, godt i regn",
-  "sum": "Lær hvordan chokolade laves fra bønne til bar og lav tre barer med jeres egne smage. Fabrikken ligger i Hannahs Laneway ved siden af Garage Project.",
-  "note": "Bookingsiden blokerede fre 20 nov, så jeg kunne ikke se om der er hold tirsdag. Ældre omtaler siger at turene mest kørte lørdage. Ikke for under 12 år.",
-  "links": [
-   [
-    "Udbyder",
-    "https://wcf.co.nz/pages/chocolate-experience-wellington"
-   ],
-   [
-    "Book",
-    "https://wcf.co.nz/products/chocolatier-for-the-day"
-   ]
-  ],
-  "checked": "fre 20 nov",
-  "conf": "low"
- },
- {
-  "id": "three-sisters-quiz",
-  "name": "Pubquiz på bryggeri i Wellington",
-  "maker": "Quiz Night at Three Sisters Brewery",
-  "area": "Wellington, Te Aro",
-  "ll": [
-   -41.2933,
-   174.78338
-  ],
-  "cat": "event",
-  "dates": [
-   "2026-12-01"
-  ],
-  "when": "tir 1 dec kl. 18.30 til 20.30",
-  "price": 0,
-  "priceText": "Gratis at deltage, I betaler for øl og mad",
-  "priceSource": "third_party",
-  "duration": "ca. 2 timer",
-  "open": "Fast quiz hver tirsdag kl. 18.30 hele 2026, også tir 1 dec ifølge Eventfinda",
-  "booking": "Kom i god tid og få et bord. Ingen tilmelding nævnt",
-  "weather": "Indendørs",
-  "sum": "Pubquiz på et lille bryggeri på Blair Street tæt på Courtenay Place, gå-afstand fra et hotel i centrum. God aften med lokale øl.",
-  "note": "Quizzen er på engelsk og fuld af lokale spørgsmål. Datoen er læst på Eventfinda, ikke på bryggeriets egen side. Andre gratis tirsdagsquizzer samme aften: Kelburn Village Pub kl. 19.00 og Amador på Willis Street kl. 18.30.",
-  "links": [
-   [
-    "Udbyder",
-    "https://www.eventfinda.co.nz/2026/quiz-night/wellington-region"
-   ]
-  ],
-  "checked": "fre 20 nov",
-  "conf": "medium"
- },
- {
-  "id": "mt-vic",
-  "name": "Udsigt fra Mount Victoria",
-  "maker": "Mount Victoria Lookout",
-  "area": "Wellington",
-  "ll": [
-   -41.29604,
-   174.79432
-  ],
-  "cat": "other",
-  "dates": [
-   "2026-12-01"
-  ],
-  "when": "tir 1 dec direkte fra færgen, ca. kl. 11.30, inden I parkerer ved Wilson Parking",
-  "price": 0,
-  "priceText": "Gratis",
-  "priceSource": "free",
-  "duration": "ca. 30 min",
-  "open": "Vej helt op til toppen ad Lookout Road. Åbningstid ikke bekræftet Ikke bekræftet for datoen.",
-  "booking": "Ingen booking",
-  "weather": "Kun værd i klart vejr. Meget blæsende",
-  "sum": "Kør direkte fra færgen op på byens udsigtspunkt og se havnen, lufthavnen og hele Wellington fra oven. Derefter parkerer I ved Wilson Parking og går resten af dagen.",
-  "note": "Vejadgang og eventuel lukketid er ikke tjekket på en officiel side fre 20 nov. Smalle snoede veje og få p-pladser ved toppen, så kør roligt op med bilen med tagtelt. Ankomst ca. kl. 11.15 med færgen.",
-  "links": [
-   [
-    "Udbyder",
-    "https://www.openstreetmap.org/node/170485240"
-   ]
-  ],
-  "checked": "fre 20 nov",
-  "conf": "medium"
- },  {
+
+
+
+  {
   "id": "waiinu-surf",
   "name": "Surf ved Waiinu Beach",
   "maker": "Waiinu Beach",
