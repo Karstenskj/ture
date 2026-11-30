@@ -57,6 +57,10 @@ window.tripBookings = {
     base: 11, from: '2026-12-01', until: '2026-12-02',
     task: 't10-20261113'
   },
+  'camp-day-14': {
+    base: 12, from: '2026-12-02', until: '2026-12-03',
+    task: 'none-waiinu-first-come'
+  },
   'camp-day-17': {
     base: 14, from: '2026-12-05', until: '2026-12-07',
     task: 't12-20261113', adults: 2, total: 72
