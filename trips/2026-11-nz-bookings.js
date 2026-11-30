@@ -65,6 +65,10 @@ window.tripBookings = {
     base: 13, from: '2026-12-03', until: '2026-12-04',
     task: 'book-fitzroy-20261130', adults: 2, total: 62.53
   },
+  'camp-whangamomona': {
+    base: 23, from: '2026-12-04', until: '2026-12-05',
+    task: 't11-20261113', adults: 2, note: 'NZ$20 for to, betales ved ankomst'
+  },
   'camp-day-17': {
     base: 14, from: '2026-12-05', until: '2026-12-07',
     task: 't12-20261113', adults: 2, total: 72
