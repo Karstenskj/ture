@@ -325,6 +325,13 @@
     tap(L.marker(x.ll,{icon:badge,title:title,alt:title,zIndexOffset:260}).addTo(map),x.html,x.ll);
   });
 
+  // Indkøb: orange S. Ændrer ikke ruten.
+  (window.TripShops || []).forEach(function (x) {
+    var badge = L.divIcon({className:'rk-shop-marker',iconSize:[24,24],iconAnchor:[12,12],
+      html:'<span class="rk-shop">S<span class="rk-label">'+safe(x.name)+'</span></span>'});
+    tap(L.marker(x.ll,{icon:badge,title:x.name,alt:x.name,zIndexOffset:240}).addTo(map),x.html,x.ll);
+  });
+
   // Ved nærliggende campingpladser lægges stednavnet på modsatte side på mobil.
   function applySide(entry) {
     var element = entry.marker.getElement();
@@ -390,6 +397,7 @@
     if ((D.bathing || []).length && window.TripIcons) {
       legend.insertAdjacentHTML('beforeend','<span><span class="rk-bathing rk-bathing--shower">'+window.TripIcons.icon('shower')+'</span>Turkis camp · brusebad</span><span><span class="rk-bathing">'+window.TripIcons.icon('swim')+'</span>Søbad · tjek vandet</span><span><span class="rk-bathing rk-bathing--uncertain">?</span>Forhold/adgang skal bekræftes</span>');
     }
+    if ((window.TripShops || []).length) legend.insertAdjacentHTML('beforeend','<span><span class="rk-shop">S</span>Orange S · supermarked eller lille butik</span>');
     if (window.TripIdeas && window.TripIdeas.spots().length) legend.insertAdjacentHTML('beforeend','<span><span class="rk-pin idea"></span>Lyserød · sjovt I kan vælge til</span>' +
       (window.TripIdeas.hasVoucher ? '<span><span class="rk-pin idea voucher"></span>Gul · gavekort eller Viator-kredit, tjek prisen</span>' : ''));
     box.appendChild(legend);
