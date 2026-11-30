@@ -1795,7 +1795,7 @@ window.tripIdeas = [
   "dates": [
    "2026-12-01"
   ],
-  "when": "tir 1 dec fra kl. 17.00, hvor Space Place åbner. Space Place er lukket onsdag formiddag",
+  "when": "tir 1 dec om eftermiddagen efter I har parkeret ved Wilson Parking. Banen kører kl. 7.30 til 20.00. Space Place åbner først kl. 17.00",
   "price": 29,
   "priceText": "$29 samlet: Cable Car retur $13 og Space Place $16.",
   "priceSource": "operator",
@@ -1971,7 +1971,7 @@ window.tripIdeas = [
   "dates": [
    "2026-12-01"
   ],
-  "when": "tir 1 dec ved solnedgang",
+  "when": "tir 1 dec direkte fra færgen, ca. kl. 11.30, inden I parkerer ved Wilson Parking",
   "price": 0,
   "priceText": "Gratis",
   "priceSource": "free",
@@ -1979,8 +1979,8 @@ window.tripIdeas = [
   "open": "Vej helt op til toppen ad Lookout Road. Åbningstid ikke bekræftet Ikke bekræftet for datoen.",
   "booking": "Ingen booking",
   "weather": "Kun værd i klart vejr. Meget blæsende",
-  "sum": "Kør op på byens udsigtspunkt og se havnen, lufthavnen og hele Wellington fra oven. Godt som afslutning på tirsdagen.",
-  "note": "Vejadgang og eventuel lukketid er ikke tjekket på en officiel side fre 20 nov. Smalle snoede veje og få p-pladser ved toppen.",
+  "sum": "Kør direkte fra færgen op på byens udsigtspunkt og se havnen, lufthavnen og hele Wellington fra oven. Derefter parkerer I ved Wilson Parking og går resten af dagen.",
+  "note": "Vejadgang og eventuel lukketid er ikke tjekket på en officiel side fre 20 nov. Smalle snoede veje og få p-pladser ved toppen, så kør roligt op med bilen med tagtelt. Ankomst ca. kl. 11.15 med færgen.",
   "links": [
    [
     "Udbyder",
@@ -1989,7 +1989,72 @@ window.tripIdeas = [
   ],
   "checked": "fre 20 nov",
   "conf": "medium"
+ },  {
+  "id": "waiinu-surf",
+  "name": "Surf ved Waiinu Beach",
+  "maker": "Waiinu Beach",
+  "area": "Waiinu Beach, ved campingpladsen",
+  "ll": [
+   -39.86489,
+   174.74617
+  ],
+  "cat": "surf",
+  "dates": [
+   "2026-12-02"
+  ],
+  "when": "ons 2 dec, når I kommer frem, helst tidligt på eftermiddagen",
+  "price": 0,
+  "priceText": "Gratis",
+  "priceSource": "free",
+  "duration": "1 til 2 timer",
+  "open": "Altid åbent",
+  "booking": "Ingen booking",
+  "weather": "Prognose for ons 2 dec fra Open-Meteo: bølger 2,5 til 2,7 m med 9 til 10 sekunder, vest. Vinden er 6 til 9 m/s fra vest og sydvest, altså pålandsvind, så bølgerne bliver rodede og store",
+  "tide": "Port Taranaki (LINZ): ons 2 dec højvande kl. 17.19, lavvande kl. 23.36",
+  "sum": "Åben strand mod Tasmanhavet lige ved campingpladsen, så I kan gå ned med brædderne, når I kommer frem.",
+  "note": "Ikke en badestrand. Der er ingen livredning og stærk strøm. Prognosen lover store, pålandsrodede bølger, så se først på dem fra stranden, og gå kun i vandet hvis det ser til at være til jeres niveau. Spottets egne forhold er ikke tjekket.",
+  "links": [
+   [
+    "Udbyder",
+    "https://www.surf-forecast.com/"
+   ]
+  ],
+  "checked": "tir 1 dec (prognosen), spottet er ikke tjekket",
+  "conf": "low"
  },
+{
+  "id": "beehive",
+  "name": "Parlamentet og Beehive",
+  "maker": "New Zealand Parliament · Pāremata Aotearoa",
+  "area": "Wellington, Molesworth Street",
+  "ll": [
+   -41.27839,
+   174.77668
+  ],
+  "cat": "culture",
+  "dates": [
+   "2026-12-01"
+  ],
+  "when": "tir 1 dec om eftermiddagen, på gåafstand fra kabelbanen på Lambton Quay",
+  "price": 0,
+  "priceText": "Gratis at se udefra",
+  "priceSource": "free",
+  "duration": "ca. 30 min udefra",
+  "open": "Rundvisning og åbningstid er ikke tjekket",
+  "booking": "Ingen booking, hvis I kun går forbi",
+  "weather": "Udendørs udefra",
+  "sum": "Regeringsbygningen, den runde Beehive, og det gamle parlamentshus ved siden af. Gå forbi og se dem på vej til eller fra kabelbanen.",
+  "note": "Parlamentets egen side kunne ikke læses, så jeg ved ikke om der er rundvisning tir 1 dec. Tjek parliament.nz før I går derhen, hvis I vil ind.",
+  "links": [
+   [
+    "Udbyder",
+    "https://www.parliament.nz/en/visit-and-learn/"
+   ]
+  ],
+  "checked": "tir 1 dec, men Parlamentets side kunne ikke læses",
+  "conf": "low"
+ },
+
  {
   "id": "southward",
   "name": "Bilmuseum i Paraparaumu",
