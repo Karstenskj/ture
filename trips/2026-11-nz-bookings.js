@@ -61,6 +61,10 @@ window.tripBookings = {
     base: 12, from: '2026-12-02', until: '2026-12-03',
     task: 'none-waiinu-first-come'
   },
+  'camp-day-15': {
+    base: 13, from: '2026-12-03', until: '2026-12-04',
+    task: 'book-fitzroy-20261130', adults: 2, total: 62.53
+  },
   'camp-day-17': {
     base: 14, from: '2026-12-05', until: '2026-12-07',
     task: 't12-20261113', adults: 2, total: 72
