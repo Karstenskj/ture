@@ -189,6 +189,9 @@
   config.areas['new-plymouth']={label:'New Plymouth',type:'urban',loc:'new-plymouth',url:'https://www.metservice.com/towns-cities/regions/taranaki/locations/new-plymouth',widget:true};
   config.camps[13]='new-plymouth';
   config.areas.christchurch={label:'Christchurch',type:'urban',loc:'christchurch',url:'https://www.metservice.com/towns-cities/regions/christchurch/locations/christchurch',widget:true};
+  config.areas.whitianga={label:'Whitianga / Hahei',type:'urban',loc:'whitianga',url:'https://www.metservice.com/towns-cities/regions/coromandel/locations/whitianga',widget:true};
+  config.camps[23]='whitianga';
+  config.camps[24]='whitianga';
   root.TripMetService=config;
   if(typeof module==='object' && module.exports)module.exports=config;
 })(typeof globalThis!=='undefined'?globalThis:this);

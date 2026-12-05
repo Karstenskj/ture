@@ -1782,7 +1782,6 @@ window.tripIdeas = [
   "checked": "fre 20 nov og efterprøvet lør 21 nov",
   "conf": "high"
  },
-
  {
   "id": "somes-island",
   "name": "Sejltur til Somes Island",
@@ -1821,10 +1820,7 @@ window.tripIdeas = [
   "checked": "fre 20 nov",
   "conf": "high"
  },
-
-
-
-  {
+ {
   "id": "waiinu-surf",
   "name": "Surf ved Waiinu Beach",
   "maker": "Waiinu Beach",
@@ -1857,7 +1853,7 @@ window.tripIdeas = [
   "checked": "tir 1 dec (prognosen), spottet er ikke tjekket",
   "conf": "low"
  },
-{
+ {
   "id": "beehive",
   "name": "Parlamentet og Beehive",
   "maker": "New Zealand Parliament · Pāremata Aotearoa",
@@ -1889,7 +1885,6 @@ window.tripIdeas = [
   "checked": "tir 1 dec, men Parlamentets side kunne ikke læses",
   "conf": "low"
  },
-
  {
   "id": "southward",
   "name": "Bilmuseum i Paraparaumu",
@@ -2338,9 +2333,9 @@ window.tripIdeas = [
   ],
   "cat": "food_drink",
   "dates": [
-   "2026-12-05"
+   "2026-12-04"
   ],
-  "when": "lør 5 dec til frokost midt på Forgotten World Highway",
+  "when": "fre 4 dec · muligt stop på den tidligere planlagte rute gennem Whangamōmona",
   "price": 29,
   "priceText": "Burger med chips $29, toast $15 (kl. 10.00 til 17.30). Passtemplet koster en lille donation, beløbet er ikke bekræftet",
   "priceSource": "operator",
@@ -2349,7 +2344,7 @@ window.tripIdeas = [
   "booking": "Ingen booking til frokost",
   "weather": "Indendørs",
   "sum": "Gammel landkro i den selverklærede Republikken Whangamōmona. Få et stempel i passet, spis en burger og hør historien om byen der erklærede sig selvstændig i 1989.",
-  "note": "Byen er allerede på jeres plan, dette er bare hvad der kan fås på kroen. Pasprisen er ikke på hotellets side. Hotellet tilbyder også ATV-ture til Bridge to Somewhere, men prisen står ikke online og turen tager for lang tid på jeres køredag.",
+  "note": "Mangahuia er bekræftet som overnatning 4.–5. december. Et krobesøg er ikke bekræftet og er ikke lagt ind som en ekstra aktivitet den 5.",
   "links": [
    [
     "Udbyder",
@@ -2359,7 +2354,7 @@ window.tripIdeas = [
   "phone": "+64 6 762 5823",
   "checked": "fre 20 nov",
   "conf": "medium",
-  "top": "2026-12-05"
+  "top": "2026-12-04"
  },
  {
   "id": "turangi-twilight-christmas-5-dec-2026",
@@ -2383,7 +2378,7 @@ window.tripIdeas = [
   "booking": "Ingen billet angivet som nødvendig. Bekræft stedet hos arrangøren via LoveTurangi før I kører.",
   "weather": "Udendørs. Tjek arrangørens opslag ved dårligt vejr.",
   "sum": "Madboder, musik og en lokal julefejring med pyntede cykler og små aktiviteter.",
-  "note": "Den nyere listing og lokalavis siger Town Centre, mens en anden siger Te Kapua Park. Bekræft mødestedet. Det er en eventoplysning til en eventuel omlægning af dagen, ikke en anbefalet ekstra tur fra Mangahuia efter lørdagens lange køredag. Hold dagens kørsel under 350 km.",
+  "note": "Arrangementets dato er lørdag 5. december. I fortsætter til Rotorua efter Taranaki Falls, så julefesten kræver, at I omlægger dagens plan. Bekræft mødestedet hos arrangøren.",
   "links": [
    [
     "Udbyder",
@@ -2408,9 +2403,9 @@ window.tripIdeas = [
   ],
   "cat": "bike",
   "dates": [
-   "2026-12-06"
+   "2026-12-05"
   ],
-  "when": "søn 6 dec, plan B hvis Crossing aflyses",
+  "when": "lør 5 dec · alternativ til den valgte Taranaki Falls-tur, kræver omlægning",
   "price": 75,
   "priceText": "$40 cykelleje plus $35 afhentning = $75 pr. person, mindst 2 personer",
   "priceSource": "operator",
@@ -2433,8 +2428,7 @@ window.tripIdeas = [
   ],
   "phone": "+64 27 678 6461",
   "checked": "fre 20 nov",
-  "conf": "low",
-  "top": "2026-12-06"
+  "conf": "low"
  },
  {
   "id": "sky-waka",
@@ -2447,10 +2441,9 @@ window.tripIdeas = [
   ],
   "cat": "gondola",
   "dates": [
-   "2026-12-06",
-   "2026-12-07"
+   "2026-12-05"
   ],
-  "when": "søn 6 dec hvis vejret er klart, ellers man 7 dec efter Taranaki Falls",
+  "when": "lør 5 dec · kun et alternativ ved klart vejr; dagens faste tur er Taranaki Falls før Rotorua",
   "price": 39,
   "priceText": "$39 for voksenpas om sommeren. Mad og glaskabine koster ekstra.",
   "priceSource": "operator",
@@ -2493,10 +2486,9 @@ window.tripIdeas = [
   ],
   "cat": "hot_pool",
   "dates": [
-   "2026-12-07",
-   "2026-12-08"
+   "2026-12-05"
   ],
-  "when": "Man 7 dec: muligt ekstra stop på køreturen gennem Taupō mod Rotorua. Kerosene Creek er dagens valgte varme bad; prioritér Waimangu.",
+  "when": "lør 5 dec · muligt kort ekstra stop ved Taupō. Kerosene Creek er dagens valgte varme bad; Waimangu ligger den 6.",
   "price": 0,
   "priceText": "Gratis adgang og parkering.",
   "priceSource": "free",
@@ -2527,9 +2519,9 @@ window.tripIdeas = [
   ],
   "cat": "boat",
   "dates": [
-   "2026-12-07"
+   "2026-12-05"
   ],
-  "when": "man 7 dec kl. 14, efter køreturen fra Whakapapa",
+  "when": "lør 5 dec · kun et alternativ, som kræver omlægning af Taranaki Falls og kørslen til Rotorua",
   "price": 65,
   "priceText": "$65 pr. person til fuld pris. Bookme har $45 kl. 14 man 7 dec. Te, kaffe og kakao med, tag selv mad og øl med",
   "priceSource": "third_party",
@@ -2550,7 +2542,7 @@ window.tripIdeas = [
   "phone": "0800 326 724",
   "checked": "fre 20 nov",
   "conf": "medium",
-  "top": "2026-12-07"
+  "top": "2026-12-05"
  },
  {
   "id": "tokaanu-private-pools",
@@ -2563,9 +2555,9 @@ window.tripIdeas = [
   ],
   "cat": "hot_pool",
   "dates": [
-   "2026-12-07"
+   "2026-12-05"
   ],
-  "when": "man 7 dec på vej fra National Park mod Rotorua, kun hvis tiden tillader det",
+  "when": "lør 5 dec på vej mod Rotorua, kun hvis tiden tillader det efter Taranaki Falls",
   "price": 14,
   "priceText": "Tredjeparten NZHotpools viser $14 pr. voksen, $28 for to. Love Taupō viser $12. Ingen pris kunne bekræftes hos udbyderen.",
   "priceSource": "third_party",
@@ -2597,10 +2589,9 @@ window.tripIdeas = [
   ],
   "cat": "games",
   "dates": [
-   "2026-12-07",
-   "2026-12-08"
+   "2026-12-05"
   ],
-  "when": "man 7 dec, kun som kort tilvalg på vej gennem Taupō mod Rotorua",
+  "when": "lør 5 dec, kun som kort tilvalg på vej gennem Taupō mod Rotorua",
   "price": null,
   "priceText": "Classic annonceres fra $25 hos udbyderen. Antal bolde og endelig pakkepris er ikke bekræftet.",
   "priceSource": "operator",
@@ -2630,9 +2621,7 @@ window.tripIdeas = [
    176.06932
   ],
   "cat": "event",
-  "dates": [
-   "2026-12-07"
-  ],
+  "dates": [],
   "when": "man 7 dec kl. 18.30 til 20.30",
   "price": 0,
   "priceText": "Gratis quiz. Mad og drikke ekstra.",
@@ -2642,7 +2631,7 @@ window.tripIdeas = [
   "booking": "Ring om bord til to på 29 Tongariro Street. Små hold er velkomne.",
   "weather": "Indendørs.",
   "sum": "Gratis storskærmsquiz med lokale hold. Et konkret socialt aftenvalg i Taupō.",
-  "note": "R18. Ikke med i den aktuelle rute: I sover ved Rotorua den 7., så quiz i Taupō kræver omlægning.",
+  "note": "R18. Arrangementet er stadig mandag 7. december; I er nu i Raglan den aften, så det indgår ikke i rejseplanen.",
   "links": [
    [
     "Udbyder",
@@ -2664,10 +2653,9 @@ window.tripIdeas = [
   ],
   "cat": "quirky",
   "dates": [
-   "2026-12-07",
-   "2026-12-08"
+   "2026-12-05"
   ],
-  "when": "tir 8 dec kl. 10 på vej nordpå, eller man 7 dec kl. 16",
+  "when": "lør 5 dec · kun hvis dagens kørsel og Taranaki Falls giver tid til et sommerudløb; ikke et fast stop",
   "price": 0,
   "priceText": "Gratis",
   "priceSource": "free",
@@ -2698,10 +2686,9 @@ window.tripIdeas = [
   ],
   "cat": "hot_pool",
   "dates": [
-   "2026-12-07",
-   "2026-12-08"
+   "2026-12-05"
   ],
-  "when": "man 7 dec om aftenen efter sejlturen, eller tir 8 dec kl. 8",
+  "when": "lør 5 dec · kun som et alternativ til andre stop ved Taupō på vej mod Rotorua",
   "price": 27,
   "priceText": "$27 pr. person, $17.50 på Bookme",
   "priceSource": "operator",
@@ -2738,9 +2725,9 @@ window.tripIdeas = [
   ],
   "cat": "boat",
   "dates": [
-   "2026-12-07"
+   "2026-12-05"
   ],
-  "when": "Ikke med i dagsplanen: kl. 17 fra Taupō passer ikke med Waimangu, Kerosene Creek og overnatning i Rotorua. Kræver omlægning.",
+  "when": "Ikke med i dagsplanen: kl. 17 fra Taupō passer ikke med kørslen til campen ved Rotorua. Kræver omlægning af dagens Taranaki Falls og Kerosene Creek.",
   "price": 65,
   "priceText": "Hos udbyderen selv ca. $65 NZD pr. person.",
   "priceSource": "operator",
@@ -2778,10 +2765,9 @@ window.tripIdeas = [
   ],
   "cat": "hot_pool",
   "dates": [
-   "2026-12-07",
-   "2026-12-08"
+   "2026-12-05"
   ],
-  "when": "Rotorua den 7. december. Waimangu og Kerosene Creek prioriteres; yderligere oplevelser kræver tid eller erstatter andre stop.",
+  "when": "Rotorua lør 5 dec · et tilvalg, der kræver ekstra tid eller erstatter andre stop; Waimangu ligger søn 6 dec",
   "price": 90,
   "priceText": "Hos udbyderen selv ca. $90 NZD pr. person.",
   "priceSource": "operator",
@@ -2815,9 +2801,9 @@ window.tripIdeas = [
   ],
   "cat": "raft_jet",
   "dates": [
-   "2026-12-08"
+   "2026-12-05"
   ],
-  "when": "tir 8 dec kl. 10.30, lige efter dæmningen ved Aratiatia åbner",
+  "when": "lør 5 dec · et alternativ, som kræver omlægning af dagen med Taranaki Falls og Rotorua",
   "price": 159,
   "priceText": "$159 pr. person til fuld pris, $119 på Bookme",
   "priceSource": "operator",
@@ -2854,9 +2840,9 @@ window.tripIdeas = [
   ],
   "cat": "other",
   "dates": [
-   "2026-12-08"
+   "2026-12-06"
   ],
-  "when": "tir 8 dec på vej til campen i Marokopa",
+  "when": "søn 6 dec · kun som ekstra afstikker fra Waitomo, hvis der er tid før aftenens glowworms",
   "price": 0,
   "priceText": "Gratis.",
   "priceSource": "free",
@@ -2864,7 +2850,7 @@ window.tripIdeas = [
   "open": "Ingen lukning vist i den læste DOC-tekst. Dynamiske varsler og adgang tir 8 dec kunne ikke bekræftes. Ikke bekræftet for datoen.",
   "booking": "Ingen booking. Parkér ved den lille parkering på Te Anga Road.",
   "weather": "Stien kan være mudret efter regn.",
-  "sum": "Kort adgang til et udsigtspunkt over et 35 m højt vandfald. Ligger på deres vej mod Marokopa.",
+  "sum": "Kort adgang til et udsigtspunkt over et 35 m højt vandfald. Et muligt ekstra stop vest for Waitomo, ikke en overnatning i Marokopa.",
   "note": "Bliv på de markerede udsigtspunkter og gå ikke forbi hegn. Kortnålen er selve vandfaldet, ikke parkeringen. En kort udsigtsadgang, ikke en ekstra vandredag.",
   "links": [
    [
@@ -2887,9 +2873,9 @@ window.tripIdeas = [
   ],
   "cat": "cave",
   "dates": [
-   "2026-12-08"
+   "2026-12-06"
   ],
-  "when": "tir 8 dec før Marokopa Falls",
+  "when": "søn 6 dec · kun en mulig ekstra afstikker vest for Waitomo; aftenens valgte besøg er Mangapohue",
   "price": 0,
   "priceText": "Gratis.",
   "priceSource": "free",
@@ -2920,10 +2906,10 @@ window.tripIdeas = [
   ],
   "cat": "kayak",
   "dates": [
-   "2026-12-09",
-   "2026-12-10"
+   "2026-12-07",
+   "2026-12-08"
   ],
-  "when": "helst tor 10 dec på hviledagen, når starttid er bekræftet",
+  "when": "helst tir 8 dec på hviledagen, når starttid er bekræftet",
   "price": 109,
   "priceText": "$109 pr. voksen for 2 timer, læst hos udbyderen lør 21 nov. Et bookinggebyr kan komme oveni. BookMe viste $86,99 fre 11 dec.",
   "priceSource": "operator",
@@ -2945,7 +2931,7 @@ window.tripIdeas = [
   "phone": "+64 21 186 0521",
   "checked": "fre 20 nov og efterprøvet lør 21 nov",
   "conf": "medium",
-  "top": "2026-12-10"
+  "top": "2026-12-08"
  },
  {
   "id": "waireinga-upper-viewpoints",
@@ -2958,10 +2944,10 @@ window.tripIdeas = [
   ],
   "cat": "other",
   "dates": [
-   "2026-12-09",
-   "2026-12-10"
+   "2026-12-07",
+   "2026-12-08"
   ],
-  "when": "ons 9 dec på vej til Raglan eller tor 10 dec",
+  "when": "man 7 dec på vej til Raglan eller tir 8 dec",
   "price": 0,
   "priceText": "Gratis.",
   "priceSource": "free",
@@ -2983,18 +2969,18 @@ window.tripIdeas = [
  },
  {
   "id": "raglan-footbridge-jump",
-  "name": "Brohop ved højvande, Raglan",
-  "maker": "Kopua Footbridge jump",
+  "name": "Gangbroen ved havnen, Raglan",
+  "maker": "Kopua Footbridge",
   "area": "Raglan",
   "ll": [
    -37.80054,
    174.86606
   ],
-  "cat": "wild_swim",
+  "cat": "other",
   "dates": [
-   "2026-12-10"
+   "2026-12-08"
   ],
-  "when": "tor 10 dec ca. kl. 11 til 12.30",
+  "when": "tir 8 dec · muligt kig på gangbroen og havnen på dagen i Raglan",
   "price": 0,
   "priceText": "Gratis",
   "priceSource": "free",
@@ -3002,10 +2988,10 @@ window.tripIdeas = [
   "walk": true,
   "open": "Altid",
   "booking": "Ingen booking",
-  "weather": "Kun ved højvande og roligt vand",
-  "tide": "LINZ Raglan: ons 9 dec højvande kl. 11.12 og 23.27, lavvande kl. 17.12. Tor 10 dec højvande kl. 11.50, lavvande kl. 5.26 og 17.50. Hop ca. kl. 11 til 12.30 tor 10 dec. Ons 9 dec er I først i Raglan om aftenen, og kl. 23.27 er for mørkt",
-  "sum": "Hop fra gangbroen ved campingpladsen ned i havnens strøm ved højvande, som de lokale gør. Gåafstand fra Te Kopua.",
-  "note": "Kun ved højvande, ved lavvande er det for lavt. Stærk strøm når vandet vender. Se dybden og de lokale først Højvande er ikke en garanti for, at der er dybt nok. Se efter de lokale, og hop kun dér, hvor de hopper.",
+  "weather": "Se på lokale forhold og tidevand ved havnen.",
+  "tide": "De tidligere tider for 9.–10. december gælder ikke for de nye rejsedatoer. Tjek LINZ for Raglan den 8. december.",
+  "sum": "Gå en tur ved gangbroen og havnen nær Te Kopua. Brohop er ikke lagt ind som en aktivitet.",
+  "note": "Tidevand og strøm ændrer sig. De tidligere klokkeslæt for brohop er fjernet sammen med de gamle datoer.",
   "links": [
    [
     "Udbyder",
@@ -3037,7 +3023,7 @@ window.tripIdeas = [
   "booking": "Køb den datobundne Christmas Lights-billet på egen side. Ingen dørsalg. Indgang Gate D på Stadium Road.",
   "weather": "Gennemføres normalt også i regn.",
   "sum": "Gamle sporvogne med lys, musik, dampmaskiner og madboder på museet efter mørkets frembrud.",
-  "note": "Kortnålen viser Great North Road-anlægget, ikke Aviation Hall. Begrænset parkering og ingen sporvognstransport fra Aviation Hall. Billetter kan blive udsolgt og kan ikke ombyttes til en anden dato.",
+  "note": "Arrangementet er stadig fredag 11. december. Cathedral Cove ligger om morgenen før cirka 2 t 29 kørsel til Auckland. Køb kun billet, hvis dagens tidsplan giver plads; ingen billet er booket. Kortnålen viser Great North Road-anlægget, ikke Aviation Hall. Begrænset parkering og ingen sporvognstransport fra Aviation Hall. Billetter kan blive udsolgt og kan ikke ombyttes til en anden dato.",
   "links": [
    [
     "Udbyder",
@@ -3050,8 +3036,7 @@ window.tripIdeas = [
   ],
   "phone": "+64 9 815 5800",
   "checked": "lør 21 nov",
-  "conf": "high",
-  "top": "2026-12-11"
+  "conf": "high"
  },
  {
   "id": "hamilton-gardens-enclosed",
@@ -3063,10 +3048,8 @@ window.tripIdeas = [
    175.3011
   ],
   "cat": "culture",
-  "dates": [
-   "2026-12-11"
-  ],
-  "when": "fre 11 dec på vej fra Raglan til Auckland",
+  "dates": [],
+  "when": "Et alternativ efter ankomsten til Auckland eller ved en anden rute; ikke lagt oven i Cathedral Cove og kørslen den 11.",
   "price": 28,
   "priceText": "$27.50 pr. voksen fra 1 okt 2026, $55 for to. Ydre haver og parkering er gratis.",
   "priceSource": "operator",
@@ -3111,7 +3094,7 @@ window.tripIdeas = [
   "booking": "Ingen booking. Hunters Plaza ved Great South Road og Sutton Crescent, under Kmart. Kontrollér arrangørens opslag samme dag.",
   "weather": "Marked i et parkeringsområde under Kmart.",
   "sum": "Spis aftensmad fra små madboder ved indkørslen til Auckland. Passer godt, hvis I først bor i den sydlige del af byen.",
-  "note": "Kortnålen viser Hunters Plaza. Gå efter markedsskiltning under Kmart. Telefonen er fra regional markedslisting og kan være et ældre nummer. Ikke indsat som et særskilt bekræftet datoevent.",
+  "note": "Et muligt måltid efter Cathedral Cove og kørslen til Auckland den 11.; tjek dagens marked og åbningstid. Kortnålen viser Hunters Plaza. Gå efter markedsskiltning under Kmart. Telefonen er fra regional markedslisting og kan være et ældre nummer. Ikke indsat som et særskilt bekræftet datoevent.",
   "links": [
    [
     "Udbyder",
@@ -3324,7 +3307,6 @@ window.tripIdeas = [
  }
 ];
 window.tripIdeaNotes = {
- "2026-12-04": "Pouākai Tarns via Mangorei Track. Efter vandringen videre via Stratford (tank/indkøb, ingen overnatning) til Whangamōmona Campground. Valgt, ikke booket.",
  "2026-11-30": "Mount Stokes er fast planlagt. Kørselsrute og DOCs sti vises på kortet. Kenepuru Road er varslet lukket 08–12 og12.30–17; afklar passage begge veje. Ingen andre glowworm-besøg er planlagt her.",
  "2026-11-21": "MetService fredag aften: tørt, skyer der letter til en fin eftermiddag ved kysten, svag vind og 17 grader. Enkelte byger i bjergene sidst på formiddagen. Zipline kl. 13 eller 14 passer med kørslen. Hejreturen kl. 15 kræver et opkald om morgenen.",
  "2026-11-22": "MetService lør 21 nov for Franz Josef: fint om morgenen, skyer om eftermiddagen og nordvestenvind. Gå Alex Knob tidligt. Er bjerget lukket inde, så er kajak på Ōkārito-lagunen kl. 8 eller kiwierne i Franz Josef gode bytter. Efter vandreturen er et privat varmt kar kl. 17.30 det oplagte.",
@@ -3332,17 +3314,18 @@ window.tripIdeaNotes = {
  "2026-11-24": "Kerr Bay er booket til den 25., og I har bekræftet ankomst. Forslag undervejs er ikke bekræftede besøg.",
  "2026-11-25": "Kør fra Kerr Bay til The Barn i Marahau. To nætter er booket til den 27.; forventet ankomst ca. kl. 15.00 og NZ$140 betales ved ankomst.",
  "2026-11-27": "Afrejse fra The Barn. Via ferrata på Tākaka Hill er foreløbigt planlagt kl. 09.30–13.30 inklusive udstyr, afhængigt af tørre forhold. Wharariki er booket til den 28.",
- "2026-11-28": "Afrejse fra Wharariki efter én booket nat. Kør til Nelson City TOP 10, planlagt 28.–29. november, men ikke booket. Aftal plads til bilen med tagtelt før booking. Tjek dagens tidevand, hvis I besøger stranden før afrejse.",
+ "2026-11-28": "Nelson City TOP 10 er booket 28.–29. november. Pris og præcis pladstype er ikke oplyst.",
  "2026-11-29": "Kør fra Nelson mod Mistletoe Bay. Bad ved Pelorus Bridge og muslinger i Havelock er de to stop, der er værd at tage. Mussel Pot har lukket mandag og tirsdag og vil have bordbestilling.",
  "2026-12-01": "Airbnb i Vic Central på The Terrace er booket 1.–2. december. Check-in efter kl. 14, check-out før kl. 11. Parkering betales separat; Wilson Upper Willis Street er et undersøgt udendørs forslag. Wētā Workshop om eftermiddagen ($63) og gratis quiz på Three Sisters Brewery fra kl. 18.30.",
- "2026-12-03": "Lake Mangamahoe og New Plymouth. Én valgt nat på Fitzroy Beach, ikke booket.",
- "2026-12-06": "Aflyses Crossing: cykel på Old Coach Road eller Fishers Track ($75, ring først), Tawhai Falls, privat varmt kar i Tokaanu og minigolf og øl på Schnapps. Sky Waka kun i klart vejr.",
- "2026-12-08": "Blue Spring, Waitomo TOP 10, aftensmad ude på The Tomo og gratis glowworms ved Mangapohue cirka21.15–22.00. Ingen betalte glowworm-ture eller andre planlagte glowworm-steder. Aftal sen tilbagekomst på campen; intet er booket.",
- "2026-12-09": "Lavvande i Kāwhia kl. 17.02 (LINZ). Grav efter varmt vand i sandet ca. kl. 15 til 19.",
- "2026-12-10": "Højvande i Raglan kl. 11.50. Det er der, man hopper fra gangbroen.",
+ "2026-12-03": "Lake Mangamahoe og New Plymouth. Fitzroy Beach er booket 3.–4. december til NZ$62,53.",
  "after": "Vinturen: Enjois heldagstur på Waiheke man 14 dec koster $122 på BookMe plus færge $64, i alt $186 pr. person plus frokost. Op til fire vingårde med 3 til 5 smagninger hver. Der var 7 pladser til den pris fre 20 nov. Gavekort og Viator: priserne på Gifting Owl og Viator kunne ikke læses, fordi begge sider afviser automatiske opslag. De gule punkter viser, hvor de efter alt at dømme kan bruges. Tjek prisen i appen, før I regner med den. Overnatning i Auckland er ikke valgt. Touchwood i Remuera havde lør 21 nov teltplads uden strøm til $75 pr. nat og en lille hytte til $130 pr. nat, som passer, når bilen er solgt.",
- "2026-12-07": "Huka Falls, bad i Kerosene Creek, Waimangu og kort Rotorua-besøg. Lake Ōkareka DOC er valgt 7.–8. december, ikke booket. Hold hovedet over vandet i den varme bæk.",
- "2026-12-11": "Cathedral Cove er fast valgt før Auckland. Afgang tidligt fra Raglan; hovedplanen omfatter ikke Pinnacles, Coastal Walkway eller The Lost Spring oveni.",
  "2026-11-26": "En hel dag fra The Barn. Vælg gåtur til Tinline, Coquille, Apple Tree eller Stilwell Bay og retur samme vej. Sammenlign afstande og tidsbudgetter i programmet; strandpauser kommer oveni. Kajak og vandtaxi er fortsat muligheder, ikke booket.",
- "2026-12-05": "Fra Whangamōmona via Moki Tunnel og Tāngarākau Gorge til booket Mangahuia. Mount Damper er fjernet."
+ "2026-12-04": "Overnatningen på Mangahuia 4.–5. december er bekræftet af jer. Whangamōmona er udgået som overnatning; tidligere reservationer er bevaret særskilt, og ændring eller refundering er ikke bekræftet.",
+ "2026-12-05": "Tongariro Crossing er aflyst på grund af vinden. Gå i stedet Taranaki Falls, cirka 6 km og 2 timer, og kør mod Rotorua via Huka Falls og Kerosene Creek efter tid. Lake Ōkareka DOC 5.–6. december er først til mølle uden booking: NZ$18 pr. voksen, NZ$36 for to. Betal campværten med EFTPOS eller brug DOC Campsite Pass.",
+ "2026-12-06": "Waimangu cirka kl. 08.30–10.30, derefter Polynesian Spa i Rotorua, som er booket søndag 6. december kl. 12.00. Afdeling, varighed og pris er ikke oplyst; kl. 12–14 er kun en planlægningsbuffer. Te Puia med Pōhutu og Te Rā-rundvisning er planlagt kl. 15.00–16.30, check-in kl. 14.45; NZ$105 pr. voksen/NZ$210 for to. Te Puia kl. 15.00 blev vist ledig ved opslag 5. december; turen er planlagt og ikke booket. Kør direkte til Waitomo, cirka 2 t 06 før pauser. Først check-in på Waitomo TOP 10 cirka kl. 18.45–19 og aftal sen retur. Kør derefter ud til aftensmad i Waitomo Village cirka kl. 19.30–20.30, videre til Mangapohue og gratis glowworms kl. 21.15–22.00. Retur til campen omkring kl. 22.30–23; slå først tagteltet op da. The Tomos egne sider er uenige om søndagsåbning: bekræft spisested og sent køkken. Blue Spring er et valgfrit alternativ, som kræver ekstra tid eller omlægning.",
+ "2026-12-07": "Waitomo → Kāwhia → Raglan. Varmt vand i sandet ved Kāwhia afhænger af lavvande; tjek LINZ for den 7. december. De tidligere tidevandstider for den 9. gælder ikke.",
+ "2026-12-08": "Hel dag i Raglan. Manu Bay er et muligt surfbesøg efter Axel og de andres anbefaling. Tjek bølger, forhold og tidevand for den 8. december; der bruges ingen tider fra den tidligere plan.",
+ "2026-12-09": "The Pinnacles er fast valgt via Webb Creek, cirka 6–7½ timer retur. Kør meget tidligt fra Raglan, cirka kl. 05.00, og fortsæt efter vandringen til Otautu Bay Farm Camp 9.–10. december. Strandcamp nord for Colville med varme møntbade. Den offentliggjorte pris er NZ$20 pr. voksen/NZ$40 for to; pris og plads på datoen skal bekræftes hos campen, 07 866 6801. Valgt, ikke booket.",
+ "2026-12-10": "Kør tidligt fra Otautu Bay til Stony Bay, hvor Coromandel Coastal Walkway starter. Gå hele turen, 20 km og cirka 7 timer retur til bilen, og kør derefter til Hahei Beach for natten 10.–11. december. Hahei har varme bade. Non Powered Main blev vist ledig til NZ$69 for to på den nye dato 10.–11., tjekket 5. december; ikke booket. Aftal sen check-in og plads til bilen med tagtelt. Stony Bay er kun vandringens start, ikke jeres overnatning.",
+ "2026-12-11": "Cathedral Cove Walk tidligt på dagen: 5 km og cirka 1½ time retur fra Grange Road; fra den gratis besøgsparkering kommer cirka 30 minutters gang hver vej oveni. Afsæt mindst 2½–3 timer plus strandpause. Kør derefter cirka 2 t 29 til Auckland. Rækkefølgen er Pinnacles den 9., Coastal Walkway den 10. og Cathedral Cove den 11."
 };

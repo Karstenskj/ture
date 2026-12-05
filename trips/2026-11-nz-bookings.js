@@ -64,7 +64,12 @@ window.tripBookings = {
   'camp-day-15': {
     base: 13, from: '2026-12-03', until: '2026-12-04',
     task: 'book-fitzroy-20261130', adults: 2, total: 62.53
-  },
+  }
+};
+
+// Tidligere reservationer; opholdene svarer ikke til den ændrede rute.
+// Ingen afbestilling, ændring eller refundering er bekræftet.
+window.tripPreviousBookings = {
   'camp-whangamomona': {
     base: 23, from: '2026-12-04', until: '2026-12-05',
     task: 't11-20261113', adults: 2, note: 'NZ$20 for to, betales ved ankomst'

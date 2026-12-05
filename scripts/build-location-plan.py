@@ -19,7 +19,7 @@ document = html.fromstring(source)
 match = re.search(r'(<script\b[^>]*\bid="rk-data"[^>]*>)(.*?)(</script>)', source, re.S)
 data = json.loads(match[2])
 
-coastal = {0, 6, 8, 9, 10, 12, 13, 17, 19, 20, 21}
+coastal = {0, 6, 8, 9, 10, 12, 13, 17, 19, 20, 21, 23, 24}
 for index, base in enumerate(data["bases"]):
     base["camp"] = index not in {11, 18}
     base["coastal"] = index in coastal
@@ -40,7 +40,9 @@ activities = {
     "s65": ("city", 30), "s66": ("drive", 0),
     "s68": ("vista", 25), "s15": ("hike", 480), "s16": ("waterfall", 120),
     "s17": ("walk", 45), "s18": ("waterfall", 45), "s20": ("swim", 45),
-    "s21": ("hike", 150), "coromandel-cove": ("walk", 180), "s22": ("city", 60), "s23": ("hike", 60),
+    "s21": ("hike", 150), "coromandel-cove": ("walk", 180),
+    "coromandel-pinnacles": ("hike", 480), "coromandel-coastal": ("hike", 420),
+    "spa-polynesian6": ("swim", 120), "te-puia6": ("walk", 90), "s22": ("city", 60), "s23": ("hike", 60),
     "s24": ("cave", 120), "s25": ("cave", 45), "s26": ("beach", 60),
     "s27": ("surf", 120), "s28": ("hike", 150), "s29": ("swim", 90),
     "s30": ("hike", 45), "s31": ("vista", 45), "s32": ("hike", 240),
@@ -67,9 +69,9 @@ data["helenaFlight"] = {
     "note": "Afgangen og flyets position er anslået ud fra 3½ timers direkte flyvning. Kun ankomsten kl. 18.10 er oplyst. Ikke flytracking."
 }
 
-stay_indexes = [0, 20, 19, 1, 2, 3, 4, 5, 5, 6, 7, 8, 8, 9, 22, 10, 21, 11, 12, 13, 23, 14, 14, 15, 16, 17, 17, 18]
+stay_indexes = [0, 20, 19, 1, 2, 3, 4, 5, 5, 6, 7, 8, 8, 9, 22, 10, 21, 11, 12, 13, 14, 15, 16, 17, 17, 24, 23, 18]
 leg_for_day = {0: 0, 1: 22, 2: 23, 4: 2, 5: 3, 6: 4, 7: 5, 9: 7, 10: 8, 11: 9, 13: 10,
-               14: 24, 15: 11, 18: 14, 19: 15, 20: 16, 21: 17, 23: 18, 24: 19, 25: 20, 27: 21}
+               14: 24, 15: 11, 18: 14, 19: 15, 20: 16, 21: 18, 22: 19, 23: 20, 25: 21, 26: 29, 27: 30}
 calendar = document.xpath('//*[@data-calendar-day]')
 days = []
 
@@ -119,12 +121,12 @@ for index, leg_index in leg_for_day.items():
     selected = []
     for card in article.xpath('.//article[@class="spot"]'):
         anchor = card.get("id", "")
-        if (index == 24 and anchor == "s25") or anchor not in spots or card.xpath('ancestor::details[@id="dag22"]'):
+        if (index == 22 and anchor == "s25") or anchor not in spots or card.xpath('ancestor::details[@id="dag22"]'):
             continue
         if spots[anchor].get("st") in {"out", "maybe", "after", "idea"}:
             continue
         selected.append(spots[anchor])
-    start = 480 if index == 23 else 420 if index in {0, 4, 20, 27} else 780 if index == 11 else 510 if index == 13 else 600 if index == 1 else 540
+    start = 270 if index == 25 else 465 if index == 22 else 360 if index == 26 else 480 if index == 27 else 420 if index in {0, 4, 20} else 780 if index == 11 else 510 if index == 13 else 600 if index == 1 else 540
     days[index]["segments"] = road_day(index, leg_index, selected, start)
 
 days[10]["note"] = "Ankomst til Kerr Bay 24. november og booket nat 24.–25. er bekræftet af jer. Køretider og stop undervejs er fortsat anslået, ikke bekræftede besøg."
@@ -132,7 +134,15 @@ days[11]["note"] = "Booket The Barn 25.–27. november. Ankomst ca. kl. 15.00 er
 days[13]["note"] = "Booket Wharariki 27.–28. november. Via ferrata er foreløbig planlagt kl. 09.30–13.30 inklusive udstyr, afhængigt af tørre forhold. Øvrige stop og tider er anslået."
 days[14]["note"] = "Nelson City TOP 10 Holiday Park er booket 28.–29. november, én nat til to voksne og bil med tagtelt. Bekræftet af jer 28. november; pris og præcis pladstype er ikke oplyst. Køretider og stop er anslået."
 days[15]["note"] = "Mistletoe Bay er booket 29.–30. november til to voksne, én nat, NZ$48. Check-in efter kl. 14 og check-out før kl. 10. Køretid og stop fra Nelson er anslået."
-days[20]["note"] = "Pouākai Tarns via Mangorei Track er valgt til 4. december. Afgang fra Fitzroy ca. kl. 07 og cirka 5½ time til vandring og pauser er anslået. Tjek bjergvejr og sporstatus; ny camp i Whangamōmona efter vandringen."
+# The actual overnight is confirmed, while the earlier stops remain an estimate.
+days[20]["segments"] = road_day(20, 16, [spots["s55"], spots["s65"]], 420)
+days[20]["segments"] += road_day(20, 17, [], days[20]["segments"][-1]["to"])
+days[20]["note"] = "Overnatningen på Mangahuia 4.–5. december er bekræftet af jer. Pouākai og kørslen via Forgotten World Highway er illustreret ud fra den tidligere plan, ikke efterbekræftede besøg. Whangamōmona udgår som overnatning. Den oprindelige Mangahuia-reservation var 5.–7. december; ændring eller refundering er ikke bekræftet."
+days[21]["note"] = "Crossing er aflyst på grund af vinden. Taranaki Falls erstatter den den 5. december, derefter Rotorua og Lake Ōkareka. Campen er først til mølle, ingen reservation, NZ$36 for to med EFTPOS til værten eller DOC Campsite Pass. Dagens tider og stop er anslået."
+days[22]["note"] = "Waimangu ved åbningstid 6. december, derefter Blue Spring og Waitomo. Aftensmad i Waitomo eller på campen: The Tomo er lukket søndag. Ingen aktivitetsbooking er bekræftet."
+days[25]["note"] = "The Pinnacles er fast den 9. december. Afgang fra Raglan omkring kl. 04.30, cirka 2 t 48 til vandringen, 6–7½ timers gang plus pauser og cirka 2 t 24 videre til Otautu Bay Farm Camp. Regn med ankomst omkring kl. 18–19 med pauser. Lang dag; tilpas ved forsinkelse eller træthed. Campen har varme møntbade og offentliggjort pris NZ$40 for to; ikke booket, ledighed skal bekræftes."
+days[26]["note"] = "Coastal Walkway er fast den 10. december: kør fra Otautu Bay omkring kl. 06.00 til Stony Bay-stistarten, cirka 1 t 04. Gå til Fletcher Bay og retur, cirka 20 km og 7 timer. Retur omkring kl. 14–15 med pauser, derefter cirka 2 t 39 til Hahei. Aftal sen indtjekning. Hahei har varme bade og viste NZ$69 for to den 10.–11. december ved opslag 5. december; ikke booket."
+days[27]["note"] = "Cathedral Cove Walk er fast på sidste dag, 11. december: 5 km og cirka 1½ time fra stistarten plus adgang og strandtid. Start tidligt fra Hahei og fortsæt derefter cirka 2½ time til Auckland. Overnatning og bilaflevering er ikke aftalt."
 
 def solo_day(index, start):
     base = days[index]["stay"]
@@ -217,18 +227,36 @@ days[16]["segments"] = [
     {"from": 1020, "to": 1200, "leg": 26, "name": "til booket Waikawa Bay efter genåbning"},
 ]
 days[16]["note"] = "Mount Stokes er fast planlagt 30. november efter check-out fra Mistletoe Bay. Natten i Waikawa Bay Holiday Park er booket, NZ$46,13 inklusive kortgebyr. Tidlig afgang og hjemkørsel efter mulig ventetid til kl. 17 er anslået; passage er ikke aftalt. Sen ankomst til campen og tidlig udkørsel til færgen skal aftales. Illustrationens venteposition er ved parkeringen, ikke live GPS."
-days[22]["segments"] = [{"from": 450, "to": 930, "point": spots["s15"]["ll"], "activity": "hike", "name": "Tongariro Alpine Crossing"}]
 manu = data["activityTargets"][0]
-days[26]["segments"] = [{"from": 600, "to": 810, "point": manu["ll"], "activity": "surf", "name": "Muligt surfbesøg · Manu Bay"}]
-# Mangapohue is the selected free glowworm visit, after darkness.
-days[24]["segments"] += [
-    {"from": 1110, "to": 1200, "point": data["bases"][16]["ll"], "activity": "food", "name": "Aftensmad ude · The Tomo i Waitomo"},
-    {"from": 1220, "to": 1255, "leg": 27, "name": "til Mangapohue før mørket"},
+days[24]["segments"] = [{"from": 600, "to": 810, "point": manu["ll"], "activity": "surf", "name": "Muligt surfbesøg · Manu Bay"}]
+# 6 December has one fixed booking at noon. Other durations are planning estimates.
+wai_progress = progress_at(data["legs"][19]["pts"], spots["s21"]["ll"])
+spa_progress = progress_at(data["legs"][19]["pts"], spots["spa-polynesian6"]["ll"])
+puia_progress = progress_at(data["legs"][19]["pts"], spots["te-puia6"]["ll"])
+waitomo_village = [-38.2614, 175.1080]  # Approximate public village centre, not a chosen restaurant.
+village_progress = progress_at(data["legs"][27]["pts"], waitomo_village)
+days[22]["segments"] = [
+    {"from": 450, "to": 510, "leg": 19, "portion": [0, wai_progress], "name": "til Waimangu ved åbningstid"},
+    {"from": 510, "to": 630, "point": spots["s21"]["ll"], "activity": "hike", "name": "Waimangu · planlagt kl. 08.30–10.30"},
+    {"from": 630, "to": 700, "leg": 19, "portion": [wai_progress, spa_progress], "name": "til booket Polynesian Spa i Rotorua"},
+    {"from": 700, "to": 720, "point": spots["spa-polynesian6"]["ll"], "activity": "walk", "name": "fremmøde før spa kl. 12"},
+    {"from": 720, "to": 840, "point": spots["spa-polynesian6"]["ll"], "activity": "swim", "name": "Polynesian Spa · booket start kl. 12, varighed anslået"},
+    {"from": 840, "to": 855, "leg": 19, "portion": [spa_progress, puia_progress], "name": "til Te Puia efter spa"},
+    {"from": 855, "to": 885, "point": spots["te-puia6"]["ll"], "activity": "food", "name": "pause før planlagt Te Puia-besøg"},
+    {"from": 885, "to": 900, "point": spots["te-puia6"]["ll"], "activity": "walk", "name": "Te Puia · fremmøde til planlagt tur"},
+    {"from": 900, "to": 990, "point": spots["te-puia6"]["ll"], "activity": "walk", "name": "Te Puia · Te Rā kl. 15, planlagt og ikke booket"},
+    {"from": 990, "to": 1140, "leg": 19, "portion": [puia_progress, 1], "name": "direkte til Waitomo efter Te Puia"},
+    {"from": 1140, "to": 1150, "point": data["bases"][16]["ll"], "activity": "camp", "name": "Check-in på Waitomo TOP 10 før middag"},
+    {"from": 1150, "to": 1160, "leg": 27, "portion": [0, village_progress], "name": "fra campen til aftensmad i Waitomo by"},
+    {"from": 1160, "to": 1170, "point": waitomo_village, "activity": "walk", "name": "fremme i Waitomo by før aftensmad"},
+    {"from": 1170, "to": 1230, "point": waitomo_village, "activity": "food", "name": "Aftensmad ude i Waitomo by"},
+    {"from": 1235, "to": 1270, "leg": 27, "portion": [village_progress, 1], "name": "fra Waitomo by til Mangapohue efter aftensmad"},
     {"from": 1275, "to": 1320, "point": spots["s25"]["ll"], "activity": "walk", "name": "Gratis glowworms · Mangapohue"},
     {"from": 1320, "to": 1355, "leg": 28, "name": "retur til Waitomo TOP 10 efter glowworms"},
+    {"from": 1355, "to": 1380, "point": data["bases"][16]["ll"], "activity": "camp", "name": "slår tagteltet op efter glowworms"},
 ]
-days[24]["note"] = "Check-in inden middag. Eneste planlagte glowworm-besøg er Mangapohue efter mørket. Aftensmad og sen indkørsel omkring22.30–23 skal afklares; ingen booking eller garanti."
-days[26]["note"] = "Surfbesøget er en mulighed i planen. Scenen viser et skøn og bekræfter ikke, at de faktisk surfer."
+days[22]["note"] = "Polynesian Spa er booket søndag 6. december med start kl. 12. Område, pris og faktisk varighed er ikke oplyst; kl. 12–14 er kun et planlægningsskøn. Waimangu kl. 08.30–10.30 og Te Puia kl. 15–16.30 er planlagt, ikke booket. Te Puia kræver fremmøde kl. 14.45 og særskilt booking; offentliggjort pris NZ$210 for to. Blue Spring er kun et tilvalg og er ikke med i dagens kørselsrute. Aftal sen check-in i Waitomo efter kl. 18 og retur omkring kl. 22.30–23. Check ind på campen omkring kl. 18.45–19, kør ud og spis i Waitomo by kl. 19.30–20.30, fortsæt til glowworms og slå først tagteltet op efter retur. Restaurant og køkkenets åbningstid skal bekræftes; The Tomos websider er uenige om søndag. Byens punkt og korte kørsel dertil er omtrentlige, ikke en valgt restaurant. Ingen andre aktivitetsbookinger er bekræftet."
+days[24]["note"] = "Surfbesøget er en mulighed i planen. Scenen viser et skøn og bekræfter ikke, at de faktisk surfer."
 
 data["locationPlan"] = {
     "timeZone": "Pacific/Auckland", "version": 1,

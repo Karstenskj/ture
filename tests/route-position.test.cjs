@@ -81,7 +81,7 @@ test('evening and overnight boundaries, hikes, and ambiguous days stay honest',(
   assert.equal(at('2026-11-24T22:00:00+13:00').scene,'sleep');
   assert.equal(at('2026-11-25T06:59:00+13:00').scene,'sleep');
   assert.equal(at('2026-11-22T12:00:00+13:00').scene,'hike');
-  assert.equal(at('2026-12-06T12:00:00+13:00').scene,'hike');
+  assert.doesNotMatch(at('2026-12-06T12:00:00+13:00').name,/Tongariro Alpine Crossing/);
   assert.equal(at('2026-11-24T20:00:00+13:00').name,'Kerr Bay Campsite');
   assert.equal(at('2026-11-25T20:00:00+13:00').name,'The Barn Cabins & Camp');
   assert.equal(at('2026-11-26T20:00:00+13:00').name,'The Barn Cabins & Camp');
@@ -99,11 +99,43 @@ test('evening and overnight boundaries, hikes, and ambiguous days stay honest',(
 test('all approximate days have ordered non-overlapping segments on valid routes',()=>{
  assert.equal(data.locationPlan.days.length,28);
  for(const d of data.locationPlan.days){let end=0;for(const s of d.segments){assert.ok(s.to>s.from);assert.ok(s.from>=end,`${d.date}: overlaps`);assert.ok(s.to<=1440);end=s.to;if(s.leg!=null)assert.ok(data.legs[s.leg].pts.length>1);}}
- assert.equal(data.bases[15].label,'man 7 dec');
+ assert.match(data.bases[15].label,/lør 5 dec/);
  assert.equal(data.bases[20].name,'A1 Kaikoura Motel & Holiday Park');
  assert.ok(!data.bases[20].provisional);
  assert.equal(data.bases[19].name,'Awaroa/Godley Head Campsite');
  assert.ok(!data.spots.some(s=>/Napier/i.test(s.name)));
+});
+test('the cancelled Crossing is replaced by Falls and the saved nights reach Coromandel',()=>{
+ const day=date=>data.locationPlan.days.find(d=>d.date===date);
+ assert.equal(day('2026-12-04').stay.name,'Mangahuia Campsite');
+ assert.equal(day('2026-12-05').stay.name,'Lake Ōkareka DOC Campsite');
+ assert.equal(day('2026-12-06').stay.name,'Waitomo TOP 10 Holiday Park');
+ assert.equal(day('2026-12-07').stay.name,'Te Kopua Whānau Camp');
+ assert.equal(day('2026-12-08').stay.name,'Te Kopua Whānau Camp');
+ assert.match(day('2026-12-09').stay.name,/Otautu Bay/);
+ assert.match(day('2026-12-10').stay.name,/Hahei/);
+ assert.equal(day('2026-12-11').stay.name,'Auckland');
+ assert.ok(day('2026-12-05').segments.some(s=>/Taranaki Falls/.test(s.name)));
+ assert.ok(day('2026-12-09').segments.some(s=>/Pinnacles/.test(s.name)&&s.activity==='hike'));
+ assert.ok(day('2026-12-10').segments.some(s=>/Coastal Walkway/.test(s.name)&&s.activity==='hike'));
+ assert.ok(day('2026-12-11').segments.some(s=>/Cathedral Cove/.test(s.name)&&s.activity==='walk'));
+ assert.ok(data.locationPlan.days.every(d=>d.segments.every(s=>!/Tongariro Alpine Crossing/.test(s.name))));
+ assert.equal(data.bases[15].firstCome,true);
+ for(const index of [23,24]) assert.equal(data.bases[index].shower,true);
+});
+test('6 December keeps the booked spa at noon and dinner out before glowworms',()=>{
+ const segments=data.locationPlan.days.find(d=>d.date==='2026-12-06').segments;
+ const spa=segments.find(s=>/Polynesian Spa/.test(s.name)&&s.activity==='swim');
+ const geyser=segments.find(s=>/Te Puia.*Te Rā/.test(s.name)&&s.activity==='walk');
+ const dinner=segments.find(s=>s.activity==='food'&&/aftensmad/i.test(s.name));
+ const glowworms=segments.find(s=>/glowworms/i.test(s.name)&&s.activity==='walk');
+ assert.equal(spa.from,720);
+ assert.equal(geyser.from,900);
+ assert.equal(dinner.from,1170);
+ assert.notDeepEqual(dinner.point,data.bases[16].ll);
+ assert.ok(dinner.to<=glowworms.from);
+ assert.ok(segments.some(s=>/check.?in|indtjek/i.test(s.name)&&s.to<=dinner.from));
+ assert.ok(segments.some(s=>s.leg===28&&s.from>=glowworms.to));
 });
 test('route interpolation follows distance and stays on the supplied path',()=>{
  const pts=[[0,0],[0,1],[0,3]];

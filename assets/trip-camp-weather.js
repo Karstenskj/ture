@@ -38,7 +38,7 @@
       var old=win.document.createElement('div');old.innerHTML=base.html;
       var price=Array.from(old.querySelectorAll('dt')).find(function(d){return /^Pris/.test(d.textContent.trim());});
       price=price && price.parentElement.querySelector('dd');
-      var status=base.optional?'Måske':base.booking?'Booket':base.bookingRequired===false?'Gratis':'På ruten';
+      var status=base.optional?'Måske':base.booking?'Booket':base.firstCome?'Først til mølle':base.bookingRequired===false?'Gratis':'På ruten';
       var photos=Array.from(old.querySelectorAll('figure')).map(function(figure){var html=figure.outerHTML;figure.remove();return html;}).join('');
       var content=old.querySelector('.rk-body') || old;
       Array.from(content.querySelectorAll('h3, .rk-sub, .sl')).forEach(function(el){el.remove();});

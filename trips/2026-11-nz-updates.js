@@ -2,6 +2,14 @@
 // Brug kun oplysninger, Karsten eller Helena har fortalt. Ingen skønnede hændelser.
 window.tripUpdates = [
   {
+    date: '2026-12-05', place: 'Polynesian Spa er booket til søndag kl. 12', anchor: 'dag23',
+    text: 'Polynesian Spa i Rotorua er booket søndag 6. december kl. 12.00. Vi planlægger Waimangu tidligt, den bookede spa kl. 12 og Te Puia kl. 15 før direkte kørsel til Waitomo og gratis glowworms om aftenen. I Waitomo checker vi ind først, kører ud til aftensmad i byen og fortsætter til glowworms; tagteltet slås først op efter retur. Te Puia er ikke booket, Blue Spring er valgfrit, og spaens afdeling, varighed og pris er ikke oplyst.'
+  },
+  {
+    date: '2026-12-05', place: 'Tongariro aflyst · videre mod Rotorua', anchor: 'dag21',
+    text: 'Tongariro Crossing er aflyst på grund af vinden. Vi sov på Mangahuia 4.–5. december og planlægger Taranaki Falls før Rotorua og Lake Ōkareka i dag. Waitomo ligger nu den 6. og Raglan den 7.–9. De to frigjorte nætter bruges i Coromandel: The Pinnacles og Otautu Bay den 9., Coastal Walkway og Hahei den 10., Cathedral Cove og derefter Auckland den 11.'
+  },
+  {
     date: '2026-11-28', place: 'Natten i Nelson er booket', anchor: 'c-nelson-top10',
     text: 'Nelson City TOP 10 Holiday Park er booket 28.–29. november. De næste to nætter i Mistletoe Bay og Waikawa Bay er også booket før færgen til Wellington.'
   },
