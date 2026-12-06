@@ -112,7 +112,7 @@ test('the cancelled Crossing is replaced by Falls and the saved nights reach Cor
  assert.equal(day('2026-12-06').stay.name,'Waitomo TOP 10 Holiday Park');
  assert.match(day('2026-12-07').stay.name,/Trestle View/);
  assert.match(day('2026-12-08').stay.name,/Otautu Bay/);
- assert.match(day('2026-12-09').stay.name,/Hahei/);
+ assert.match(day('2026-12-09').stay.name,/Miranda/);
  assert.equal(day('2026-12-10').stay.name,'Auckland');
  assert.equal(day('2026-12-11').stay.name,'Auckland');
  assert.ok(day('2026-12-05').segments.some(s=>/Taranaki Falls/.test(s.name)));

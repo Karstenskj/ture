@@ -190,7 +190,7 @@
   config.camps[13]='new-plymouth';
   config.areas.christchurch={label:'Christchurch',type:'urban',loc:'christchurch',url:'https://www.metservice.com/towns-cities/regions/christchurch/locations/christchurch',widget:true};
   config.areas.whitianga={label:'Whitianga / Hahei',type:'urban',loc:'whitianga',url:'https://www.metservice.com/towns-cities/regions/coromandel/locations/whitianga',widget:true};
-  config.camps[23]='whitianga';
+  config.camps[23]='thames';
   config.camps[24]='whitianga';
   config.areas.thames={label:'Thames',type:'urban',loc:'thames',url:'https://www.metservice.com/towns-cities/regions/coromandel/locations/thames',widget:true};
   config.camps[25]='thames';
