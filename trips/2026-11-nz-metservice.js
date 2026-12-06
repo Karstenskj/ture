@@ -195,7 +195,7 @@
   config.areas.thames={label:'Thames',type:'urban',loc:'thames',url:'https://www.metservice.com/towns-cities/regions/coromandel/locations/thames',widget:true};
   config.camps[25]='thames';
   config.areas.dargaville={label:'Dargaville / Waipoua',type:'urban',loc:'dargaville',url:'https://www.metservice.com/towns-cities/regions/northland/locations/dargaville',widget:true};
-  config.camps[26]='dargaville';
+  config.camps[26]='auckland';
   root.TripMetService=config;
   if(typeof module==='object' && module.exports)module.exports=config;
 })(typeof globalThis!=='undefined'?globalThis:this);
