@@ -2,8 +2,8 @@
 // Brug kun oplysninger, Karsten eller Helena har fortalt. Ingen skønnede hændelser.
 window.tripUpdates = [
   {
-    date: '2026-12-06', place: 'Kun én nat i Raglan · Trestle View ved Pinnacles', anchor: 'dag25',
-    text: 'Raglan er nu kun natten 7.–8. december. Den 8. kører vi efter surf til Trestle View (DOC) lige ved stistarten til The Pinnacles, så vandringen den 9. starter ved teltet. Otautu Bay den 9., Hahei den 10. og Auckland den 11. er uændrede. Trestle View er ikke booket og skal bookes online hos DOC.'
+    date: '2026-12-06', place: 'Ny rute · direkte til Coromandel', anchor: 'dag24',
+    text: 'På grund af store bølger i Raglan er Raglan og Kāwhia droppet. Mandag 7. december kører vi fra Waitomo til Trestle View ved Pinnacles-stien, tirsdag den 8. er The Pinnacles og Otautu Bay, onsdag den 9. Coastal Walkway og Hahei, torsdag den 10. kører vi til Auckland (Cathedral Cove er droppet), og fredag den 11. er en fri dag nord for Auckland. Intet er booket.'
   },
   {
     date: '2026-12-05', place: 'Polynesian Spa er booket til søndag kl. 12', anchor: 'dag23',

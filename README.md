@@ -2,7 +2,9 @@
 
 ## Aktuel plan · bekræftet 5. december 2026
 
-**Ændret 6. december:** Raglan er kun natten 7.–8. december. Natten 8.–9. er Trestle View (DOC, `camp-trestle-view`, base 25) ved stistarten til The Pinnacles; vandringen starter derfra den 9. kl. ca. 07.30. Camp ikke booket, skal bookes online hos DOC (NZ$10 pr. voksen), og tagtelt på hovedparkeringen skal afklares med Kauaeranga Visitor Centre, 07 867 9080. Ingen oplyst varm bruser. Ruterne ligger i `legs[21]` (Raglan → Trestle View) og `legs[31]` (Trestle View → Otautu Bay). Ældre afsnit nedenfor om Raglan 7.–9. er historik.
+**Ny rute 6. december (afløser teksten nedenfor):** Raglan og Kāwhia er droppet på grund af store bølger. 7. dec Waitomo → Trestle View (DOC, `camp-trestle-view`, base 25), 8. dec Pinnacles + Otautu Bay, 9. dec Coastal Walkway + Hahei, 10. dec Hahei → Auckland (Cathedral Cove droppet), 11. dec fri dag nord for Auckland (Leigh / Goat Island, Warkworth; `legs[21]`, `dag29`). Tāne Mahuta, Duke's Nose og Cape Reinga ligger som længere ture på kortet. Ruter: `legs[20]` Waitomo → Trestle View, `legs[31]` Trestle View → Otautu Bay. Ikke booket: Trestle View skal bookes online hos DOC for 7.–8. dec.
+
+**Ændret 6. december (tidligere):** Raglan er kun natten 7.–8. december. Natten 8.–9. er Trestle View (DOC, `camp-trestle-view`, base 25) ved stistarten til The Pinnacles; vandringen starter derfra den 9. kl. ca. 07.30. Camp ikke booket, skal bookes online hos DOC (NZ$10 pr. voksen), og tagtelt på hovedparkeringen skal afklares med Kauaeranga Visitor Centre, 07 867 9080. Ingen oplyst varm bruser. Ruterne ligger i `legs[21]` (Raglan → Trestle View) og `legs[31]` (Trestle View → Otautu Bay). Ældre afsnit nedenfor om Raglan 7.–9. er historik.
 
 Tongariro Crossing blev aflyst på grund af vind. Karsten og Helena bekræfter, at de sov på Mangahuia 4.–5. december. Den oprindelige Mangahuia-reservation 5.–7. december (NZ$72) og Whangamōmona-reservationen 4.–5. december er bevaret i `window.tripPreviousBookings`; ingen ændring, afbestilling eller refundering er bekræftet. Brug ikke de gamle reservationsdatoer som nye ophold eller som et betalt beløb for den faktiske Mangahuia-nat.
 
