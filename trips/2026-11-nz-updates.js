@@ -2,6 +2,10 @@
 // Brug kun oplysninger, Karsten eller Helena har fortalt. Ingen skønnede hændelser.
 window.tripUpdates = [
   {
+    date: '2026-12-06', place: 'Kun én nat i Raglan · Trestle View ved Pinnacles', anchor: 'dag25',
+    text: 'Raglan er nu kun natten 7.–8. december. Den 8. kører vi efter surf til Trestle View (DOC) lige ved stistarten til The Pinnacles, så vandringen den 9. starter ved teltet. Otautu Bay den 9., Hahei den 10. og Auckland den 11. er uændrede. Trestle View er ikke booket og skal bookes online hos DOC.'
+  },
+  {
     date: '2026-12-05', place: 'Polynesian Spa er booket til søndag kl. 12', anchor: 'dag23',
     text: 'Polynesian Spa i Rotorua er booket søndag 6. december kl. 12.00. Vi planlægger Waimangu tidligt, den bookede spa kl. 12 og Te Puia kl. 15 før direkte kørsel til Waitomo og gratis glowworms om aftenen. I Waitomo checker vi ind først, kører ud til aftensmad i byen og fortsætter til glowworms; tagteltet slås først op efter retur. Te Puia er ikke booket, Blue Spring er valgfrit, og spaens afdeling, varighed og pris er ikke oplyst.'
   },

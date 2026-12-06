@@ -2,6 +2,8 @@
 
 ## Aktuel plan · bekræftet 5. december 2026
 
+**Ændret 6. december:** Raglan er kun natten 7.–8. december. Natten 8.–9. er Trestle View (DOC, `camp-trestle-view`, base 25) ved stistarten til The Pinnacles; vandringen starter derfra den 9. kl. ca. 07.30. Camp ikke booket, skal bookes online hos DOC (NZ$10 pr. voksen), og tagtelt på hovedparkeringen skal afklares med Kauaeranga Visitor Centre, 07 867 9080. Ingen oplyst varm bruser. Ruterne ligger i `legs[21]` (Raglan → Trestle View) og `legs[31]` (Trestle View → Otautu Bay). Ældre afsnit nedenfor om Raglan 7.–9. er historik.
+
 Tongariro Crossing blev aflyst på grund af vind. Karsten og Helena bekræfter, at de sov på Mangahuia 4.–5. december. Den oprindelige Mangahuia-reservation 5.–7. december (NZ$72) og Whangamōmona-reservationen 4.–5. december er bevaret i `window.tripPreviousBookings`; ingen ændring, afbestilling eller refundering er bekræftet. Brug ikke de gamle reservationsdatoer som nye ophold eller som et betalt beløb for den faktiske Mangahuia-nat.
 
 5. december: Taranaki Falls i stedet for Crossing, derefter Huka Falls/Kerosene Creek efter tid og Lake Ōkareka DOC 5.–6. december. Ōkareka kræver ingen booking; først til mølle. NZ$18 pr. voksen pr. nat, NZ$36 for to; DOC Campsite Pass foretrækkes, ellers EFTPOS direkte til campværten. [DOCs pladsoplysninger](https://www.doc.govt.nz/parks-and-recreation/places-to-go/bay-of-plenty/places/lake-okareka-scenic-reserve/things-to-do/lake-okareka-campsite/).

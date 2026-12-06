@@ -192,6 +192,8 @@
   config.areas.whitianga={label:'Whitianga / Hahei',type:'urban',loc:'whitianga',url:'https://www.metservice.com/towns-cities/regions/coromandel/locations/whitianga',widget:true};
   config.camps[23]='whitianga';
   config.camps[24]='whitianga';
+  config.areas.thames={label:'Thames',type:'urban',loc:'thames',url:'https://www.metservice.com/towns-cities/regions/coromandel/locations/thames',widget:true};
+  config.camps[25]='thames';
   root.TripMetService=config;
   if(typeof module==='object' && module.exports)module.exports=config;
 })(typeof globalThis!=='undefined'?globalThis:this);
