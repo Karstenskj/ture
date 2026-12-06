@@ -3,7 +3,7 @@
 window.tripUpdates = [
   {
     date: '2026-12-06', place: 'Ny rute · direkte til Coromandel', anchor: 'dag24',
-    text: 'På grund af store bølger i Raglan er Raglan og Kāwhia droppet. Mandag 7. december kører vi fra Waitomo til Trestle View ved Pinnacles-stien, tirsdag den 8. er The Pinnacles og Otautu Bay, onsdag den 9. Coastal Walkway og Miranda ved Firth of Thames, torsdag den 10. kører vi fra Miranda via Warkworth til Leigh / Goat Island med snorkling og sover ved Whangateau, og fredag den 11. er vi ved Tāwharanui og kører til Auckland (Tāne Mahuta, Cathedral Cove og Hahei er droppet). Intet er booket.'
+    text: 'På grund af store bølger i Raglan er Raglan og Kāwhia droppet. Mandag 7. december kører vi fra Waitomo til Trestle View ved Pinnacles-stien, tirsdag den 8. er The Pinnacles og Otautu Bay, onsdag den 9. Coastal Walkway og Miranda ved Firth of Thames, torsdag den 10. kører vi fra Miranda via Warkworth til Leigh / Goat Island med snorkling og sover i strandcampen ved Tāwharanui, og fredag den 11. er vi stadig ved Tāwharanui om morgenen og kører derefter til Auckland (Tāne Mahuta, Cathedral Cove og Hahei er droppet). Intet er booket.'
   },
   {
     date: '2026-12-05', place: 'Polynesian Spa er booket til søndag kl. 12', anchor: 'dag23',
