@@ -2,6 +2,10 @@
 // Brug kun oplysninger, Karsten eller Helena har fortalt. Ingen skønnede hændelser.
 window.tripUpdates = [
   {
+    date: '2026-12-10', place: 'Regn · hytte syd for Coromandel by', anchor: 'dag28',
+    text: 'På grund af regn sover vi natten til den 10. og natten til den 11. december i en hytte ca. 15 min syd for Coromandel by. Miranda, Goat Island og Tāwharanui er droppet. Fredag den 11. kører vi til Parnell i Auckland og stopper undervejs ved genbrugsstationen i Thames med de tomme gasflasker og ved en selvbetjent bilvask i Greenlane.'
+  },
+  {
     date: '2026-12-06', place: 'Ny rute · direkte til Coromandel', anchor: 'dag24',
     text: 'På grund af store bølger i Raglan er Raglan og Kāwhia droppet. Mandag 7. december kører vi fra Waitomo til Trestle View ved Pinnacles-stien, tirsdag den 8. er The Pinnacles og Otautu Bay, onsdag den 9. Coastal Walkway og Miranda ved Firth of Thames, torsdag den 10. kører vi fra Miranda via Warkworth til Leigh / Goat Island med snorkling og sover i strandcampen ved Tāwharanui, og fredag den 11. er vi stadig ved Tāwharanui om morgenen og kører derefter til Auckland (Tāne Mahuta, Cathedral Cove og Hahei er droppet). Intet er booket.'
   },

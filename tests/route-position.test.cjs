@@ -112,13 +112,14 @@ test('the cancelled Crossing is replaced by Falls and the saved nights reach Cor
  assert.equal(day('2026-12-06').stay.name,'Waitomo TOP 10 Holiday Park');
  assert.match(day('2026-12-07').stay.name,/Trestle View/);
  assert.match(day('2026-12-08').stay.name,/Otautu Bay/);
- assert.match(day('2026-12-09').stay.name,/Miranda/);
- assert.match(day('2026-12-10').stay.name,/Tāwharanui/);
+ assert.match(day('2026-12-09').stay.name,/Hytte/);
+ assert.match(day('2026-12-10').stay.name,/Hytte/);
  assert.equal(day('2026-12-11').stay.name,'Auckland');
  assert.ok(day('2026-12-05').segments.some(s=>/Taranaki Falls/.test(s.name)));
  assert.ok(day('2026-12-08').segments.some(s=>/Pinnacles/.test(s.name)&&s.activity==='hike'));
  assert.ok(day('2026-12-09').segments.some(s=>/Coastal Walkway/.test(s.name)&&s.activity==='hike'));
- assert.ok(day('2026-12-10').segments.some(s=>/Goat Island/.test(s.name)));
+ assert.ok(day('2026-12-11').segments.some(s=>/Thames genbrugsstation/.test(s.name)));
+ assert.ok(day('2026-12-11').segments.some(s=>/Wash Depot/.test(s.name)));
  assert.ok(data.locationPlan.days.every(d=>d.segments.every(s=>!/Tongariro Alpine Crossing/.test(s.name))));
  assert.equal(data.bases[15].firstCome,true);
  for(const index of [23,24]) assert.equal(data.bases[index].shower,true);
