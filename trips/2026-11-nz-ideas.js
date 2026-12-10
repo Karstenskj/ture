@@ -3106,6 +3106,33 @@ window.tripIdeas = [
   "conf": "medium"
  },
  {
+  "id": "pokeno-is",
+  "name": "Is i Pokeno",
+  "maker": "Pokeno Takeaways",
+  "area": "Pōkeno, på vejen til Auckland",
+  "ll": [
+   -37.2460287,
+   175.0220548
+  ],
+  "cat": "food_drink",
+  "dates": [
+   "2026-12-11"
+  ],
+  "when": "fre 11 dec på vej til Auckland",
+  "price": null,
+  "priceText": "Pris ikke fundet.",
+  "open": "Ikke fundet.",
+  "sum": "Byen ligger lige på ruten, hvor I kører på motorvejen. Pokeno Takeaways (57 Great South Road) er kendt for store, billige is. Det står kun på tredjepartssider, og jeg har ikke fundet åbningstiderne.",
+  "links": [
+   [
+    "Omtale",
+    "https://maps.roadtrippers.com/nz/n/food-drink/pokeno-takeaways"
+   ]
+  ],
+  "checked": "tor 10 dec",
+  "conf": "low"
+ },
+ {
   "id": "waiheke-island-wine-tours-premium",
   "name": "Vintur på Waiheke, 3 vingårde",
   "maker": "Waiheke Island Wine Tours · Premium Waiheke Wine Tour",
