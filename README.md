@@ -323,6 +323,8 @@ Bekræftede bookinger i Opgaver markeres med `data-confirmed="true" checked disa
 
 Gule punkter er forslag med feltet `vouchers`: Helenas Gifting Owl-gavekort ($83 AUD) og Viator-kredit ($60 AUD, højst $120 AUD for to i alt). Begge sider afviser automatiske opslag, så priserne dér er ikke læst, og mærket siger "tjek prisen". Viator-kreditten bruges på én booking, og en rest går tabt.
 
+**12 dec · Waiheke valgt:** Man 14 dec tager Karsten og Helena selv til Waiheke. Færgebilletten (2 x adult standard return, ikke Off Peak) købes i Fullers' billetluge på Downtown Ferry Terminal før færgen kl. 10.00; Bookmes færgebillet havde ingen afgange. Vinsmagning hos Mudbrick ved Mātiatia, $31 pr. person, uden booking. Forslaget `diy-waiheke-ferry-bus-wineries` har `top` 14 dec og står i fanen Efter; Enjoi er ikke længere bedste bud.
+
 Fjern et forslag ved at slette dets blok i datafilen. Forslagene har ingen fotos. Intet er booket.
 
 Ledighedstjekket fra 20 nov står i campingkortenes række Ledighed og øverst i Opgaver. DOC's bookingside afviser automatiske tjek, og det må ikke omgås; Kerr Bay og Mangahuia er derfor kun vurderet ud fra størrelse og ugedag.

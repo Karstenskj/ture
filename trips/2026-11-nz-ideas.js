@@ -3212,44 +3212,45 @@ window.tripIdeas = [
  },
  {
   "id": "diy-waiheke-ferry-bus-wineries",
-  "name": "Vin på egen hånd på Waiheke",
-  "maker": "Waiheke på egen hånd: færge, bus og fire vingårde",
-  "area": "Waiheke Island (Oneroa og Onetangi Road)",
+  "name": "Valgt: Waiheke på egen hånd, færge og Mudbrick",
+  "maker": "Fullers360 færge og Mudbrick cellar door",
+  "area": "Waiheke Island (Mātiatia og Oneroa)",
   "ll": [
    -36.79224,
    175.00024
   ],
   "cat": "brewery_winery",
   "dates": [
-   "2026-12-12",
-   "2026-12-13",
-   "2026-12-14",
-   "2026-12-15",
-   "2026-12-16"
+   "2026-12-14"
   ],
-  "when": "alle dage, helst man 14 til ons 16 dec hvor der er færrest julefester",
-  "price": 185,
-  "priceText": "Ca. $185 pr. person: Island Direct $64 retur, bus højst $20 (dagsloft med kontaktløst kort), Mudbrick $31, Tantalus $25, Stonyridge $35 og Cable Bay ca. $10 (Cable Bays pris kun set hos tredjepart). Plus frokost.",
+  "when": "man 14 dec, færgen kl. 10.00 fra Auckland, hjem når I vil",
+  "price": 96,
+  "priceText": "Ca. $96 pr. person, ca. $192 for to: Fullers standard retur ca. $65 og Mudbrick Tasting eller Icon Tasting $31. Frokost og evt. smagning hos Cable Bay kommer oveni.",
   "priceSource": "operator",
-  "duration": "kl. 9.15 til 16.15 eller 18.15",
-  "open": "Mudbrick dagligt kl. 10 til 17. Cable Bay dagligt kl. 11 til 17. Tantalus dagligt kl. 11 til 17. Stonyridge kl. 11 til 16 (lør til 17). Ingen af dem nævner særlige decembertider",
-  "booking": "Book Cable Bay og Stonyridge på nettet et par dage før, især i weekenden. Mudbrick og Tantalus kan klares uden booking for 2",
-  "weather": "Virker i regn, men gåturen fra Mātiatia til Mudbrick (ca. 15 min op ad bakke) og ventetid på bussen er våd",
-  "sum": "Tag færgen kl. 9.15, gå til Mudbrick og Cable Bay ved havnen, og tag bus 50 til Onetangi Road, hvor Tantalus, Stonyridge og Wild Estate ligger få hundrede meter fra hinanden. Ca. 16 smagninger i alt, I bestemmer selv tempoet.",
-  "note": "Bustider er ikke bekræftet fre 20 nov, tjek AT Mobile. Busserne kører ca. hver halve time ifølge tredjepart. Ingen guide, og I skal selv holde styr på tiden til færgen. Island Direct sidste færge hjem kl. 23.15 man til lør, kl. 20.45 søn.",
+  "duration": "kl. 10.00 fra Auckland, ca. 40 min sejlads, hjem med en senere færge når I vil",
+  "open": "Mudbrick dagligt kl. 10 til 17. Cable Bay dagligt kl. 11 til 17. Ingen af dem nævner særlige decembertider",
+  "booking": "Intet bookes på forhånd. Køb 2 x adult standard return to Waiheke i Fullers' billetluge eller automat på Downtown Ferry Terminal, 99 Quay Street, 15 til 20 min før kl. 10. Ikke Off Peak, den gælder først fra kl. 13 fra Auckland. Mudbrick tager imod uden booking, når I er under 7",
+  "weather": "Stien fra Mātiatia op til Mudbrick går op ad bakke med trapper, ca. 15 til 30 min. Regner det, er taxa ca. 3 min",
+  "sum": "Færgen kl. 10.00 fra Downtown Ferry Terminal til Mātiatia. Gå fra terminalen mod parkeringspladsen, over gangbroen og op ad stien til udsigtspunktet på Nick Johnstone Drive. Mudbricks indgang ligger ca. 200 m længere fremme. Smag vin i Mudbricks cellar door. Cable Bay ligger på samme vej, hvis I vil smage mere eller spise frokost. Gå tilbage til færgen, når I vil hjem.",
+  "note": "Færgebilletten købes ved færgen, fordi Bookmes billet ikke havde afgange lør 12 dec. Fullers' egen side afviser automatiske opslag, så færgeprisen er fra søgeresultater. Mudbricks priser og tider er fra deres egen side. Husk billed-ID til smagningen.",
   "links": [
    [
-    "Udbyder",
+    "Mudbrick",
     "https://mudbrick.co.nz/tours-tasting/"
    ],
    [
-    "Book",
-    "https://stonyridge.com/pages/wine-tasting"
+    "Færge",
+    "https://www.fullers.co.nz/waiheke-ferry-tickets"
+   ],
+   [
+    "Cable Bay",
+    "https://cablebay.nz/reservations/"
    ]
   ],
   "phone": "+64 9 372 9050",
-  "checked": "fre 20 nov",
-  "conf": "medium"
+  "checked": "lør 12 dec",
+  "conf": "medium",
+  "top": "2026-12-14"
  },
  {
   "id": "vi-auckland-sky-tower",
@@ -3329,8 +3330,7 @@ window.tripIdeas = [
   ],
   "phone": "+64 508 236 564",
   "checked": "fre 20 nov",
-  "conf": "high",
-  "top": "2026-12-14"
+  "conf": "high"
  }
 ];
 window.tripIdeaNotes = {
@@ -3345,7 +3345,7 @@ window.tripIdeaNotes = {
  "2026-11-29": "Kør fra Nelson mod Mistletoe Bay. Bad ved Pelorus Bridge og muslinger i Havelock er de to stop, der er værd at tage. Mussel Pot har lukket mandag og tirsdag og vil have bordbestilling.",
  "2026-12-01": "Airbnb i Vic Central på The Terrace er booket 1.–2. december. Check-in efter kl. 14, check-out før kl. 11. Parkering betales separat; Wilson Upper Willis Street er et undersøgt udendørs forslag. Wētā Workshop om eftermiddagen ($63) og gratis quiz på Three Sisters Brewery fra kl. 18.30.",
  "2026-12-03": "Lake Mangamahoe og New Plymouth. Fitzroy Beach er booket 3.–4. december til NZ$62,53.",
- "after": "Vinturen: Enjois heldagstur på Waiheke man 14 dec koster $122 på BookMe plus færge $64, i alt $186 pr. person plus frokost. Op til fire vingårde med 3 til 5 smagninger hver. Der var 7 pladser til den pris fre 20 nov. Gavekort og Viator: priserne på Gifting Owl og Viator kunne ikke læses, fordi begge sider afviser automatiske opslag. De gule punkter viser, hvor de efter alt at dømme kan bruges. Tjek prisen i appen, før I regner med den. Overnatning i Auckland er ikke valgt. Touchwood i Remuera havde lør 21 nov teltplads uden strøm til $75 pr. nat og en lille hytte til $130 pr. nat, som passer, når bilen er solgt.",
+ "after": "Vinturen er valgt: man 14 dec tager I selv til Waiheke. Køb 2 x adult standard return i Fullers' billetluge på 99 Quay Street og tag færgen kl. 10.00. Gå fra Mātiatia op til Mudbrick og smag vin i deres cellar door ($31 pr. person, ingen booking). Ca. $192 for to plus frokost. Gavekort og Viator: priserne på Gifting Owl og Viator kunne ikke læses, fordi begge sider afviser automatiske opslag. De gule punkter viser, hvor de efter alt at dømme kan bruges. Tjek prisen i appen, før I regner med den. Overnatning i Auckland er ikke valgt. Touchwood i Remuera havde lør 21 nov teltplads uden strøm til $75 pr. nat og en lille hytte til $130 pr. nat, som passer, når bilen er solgt.",
  "2026-11-26": "En hel dag fra The Barn. Vælg gåtur til Tinline, Coquille, Apple Tree eller Stilwell Bay og retur samme vej. Sammenlign afstande og tidsbudgetter i programmet; strandpauser kommer oveni. Kajak og vandtaxi er fortsat muligheder, ikke booket.",
  "2026-12-04": "Overnatningen på Mangahuia 4.–5. december er bekræftet af jer. Whangamōmona er udgået som overnatning; tidligere reservationer er bevaret særskilt, og ændring eller refundering er ikke bekræftet.",
  "2026-12-05": "Tongariro Crossing er aflyst på grund af vinden. Gå i stedet Taranaki Falls, cirka 6 km og 2 timer, og kør mod Rotorua via Huka Falls og Kerosene Creek efter tid. Lake Ōkareka DOC 5.–6. december er først til mølle uden booking: NZ$18 pr. voksen, NZ$36 for to. Betal campværten med EFTPOS eller brug DOC Campsite Pass.",
